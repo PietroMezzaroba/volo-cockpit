@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy di Finestrino</title>
+<meta name="description" content="Quali dati usa l’app Finestrino, perché, e come cancellarli.">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="preload" href="google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<style>
+.policy { padding-block: var(--space-3xl) var(--section-gap-s); }
+.policy h1 { font-size: var(--text-display-s); max-width: 18ch; overflow-wrap: anywhere; }
+.policy .date { color: var(--color-muted); margin-top: var(--space-md); }
+.policy section { border-top: 1px solid var(--color-rule); padding-block: var(--space-lg); display: grid; column-gap: var(--gap-columns); grid-template-columns: minmax(0, 1fr); }
+.policy section:first-of-type { margin-top: var(--space-2xl); }
+.policy h2 { font-size: var(--text-xl); margin-bottom: var(--space-sm); }
+.policy p { max-width: 65ch; }
+.policy section p + p { margin-top: var(--space-sm); }
+@media (min-width: 800px) { .policy section { grid-template-columns: 16rem minmax(0, 1fr); } .policy h2 { grid-row: 1 / span 9; } .policy section p { grid-column: 2; } }
+</style>
+</head>
+<body>
+<header class="nav"><div class="container"><a class="wordmark" href="./">Finestrino</a><a class="code" href="https://github.com/PietroMezzaroba/volo-cockpit">GitHub</a></div></header>
+<main class="policy prose"><div class="container"><h1>Informativa sulla privacy di Finestrino</h1><p class="date">Aggiornata il 22 dicembre 2026</p><section><h2>In breve</h2><p>Finestrino, che prima si chiamava Volo Cockpit, non ha account, pubblicità né statistiche. Lo sviluppatore non riceve nessun dato dall’app.</p><p>Con la rete l’app contatta due servizi esterni: OpenStreetMap per la mappa e BeaconDB per sapere dove sono le antenne telefoniche.</p></section><section><h2>Chi la pubblica</h2><p>L’app è pubblicata da <strong>Officina Icaro</strong>, cioè Pietro Mezzaroba.</p><p>Per domande sulla privacy scrivi all’indirizzo email indicato nella scheda dell’app su Google Play, oppure apri una segnalazione su <a href="https://github.com/PietroMezzaroba/volo-cockpit/issues">GitHub</a>. Le segnalazioni su GitHub sono pubbliche: non metterci dati personali.</p></section><section><h2>Posizione</h2><p>L’app legge la posizione precisa per mostrare quota, velocità, luogo e traccia del volo. Senza il permesso queste pagine restano vuote.</p><p>Se «Continua in background» è attivo, la legge anche a schermo spento o mentre usi altre app: in quel caso c’è sempre una notifica, con il tasto per fermarla. Si spegne da sola dopo due ore senza spostarti, o mezz’ora dopo l’atterraggio.</p><p>La posizione viene elaborata sul telefono e non viene inviata allo sviluppatore.</p></section><section><h2>Mappa</h2><p>Quando apri una mappa, l’app scarica i riquadri da <a href="https://www.openstreetmap.org">OpenStreetMap</a>. La richiesta contiene l’indirizzo IP e la zona mostrata, che di solito è quella intorno a te. Vale la sua <a href="https://osmfoundation.org/wiki/Privacy_Policy">informativa</a>.</p></section><section><h2>Antenne telefoniche</h2><p>Per trovare l’antenna a cui sei collegato, l’app invia a <a href="https://beacondb.net">BeaconDB</a> gli identificativi della cella: tipo di rete, operatore, area e numero di cella, anche dei settori vicini della stessa antenna. La richiesta contiene anche l’indirizzo IP. Da questi dati si può ricavare la zona in cui ti trovi. La posizione GPS non viene inviata.</p></section><section><h2>Telefono</h2><p>Il permesso «Telefono» serve a leggere il tipo di rete e i dati delle celle. L’app non legge il numero, le chiamate, i contatti né l’IMSI.</p></section><section><h2>Registri</h2><p>I CSV dei voli e della rete contengono posizione, orari e celle. Li crei tu, oppure partono da soli al decollo se «Parte da sola al decollo» è attivo. Restano sul telefono, nell’area privata dell’app e in Download/VoloCockpit, e nessuno li riceve se non li condividi tu.</p></section><section><h2>Conservazione e cancellazione</h2><p>Per eliminare i dati dell’app: Impostazioni di Android, App, Finestrino (Volo Cockpit nelle versioni precedenti), Spazio di archiviazione, Cancella dati. I CSV in Download/VoloCockpit vanno eliminati a parte, anche dopo la disinstallazione.</p><p>Se usi il backup di Android, una copia dei dati dell’app può finire nel tuo account Google.</p></section><section><h2>Modifiche</h2><p>Se questa informativa cambia, la nuova versione viene pubblicata in questa pagina con la data aggiornata.</p></section></div></main>
+</body>
+</html>

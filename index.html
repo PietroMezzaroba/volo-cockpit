@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volo Cockpit, il volo seguito dal finestrino con il telefono</title>
+<meta name="description" content="App Android per chi vola da passeggero: quota, velocità, fasi del volo, quota della cabina e cosa c’è sotto, con i sensori del telefono e anche senza rete.">
+<meta property="og:title" content="Volo Cockpit">
+<meta property="og:description" content="App Android per chi vola da passeggero: quota, velocità, fasi del volo, quota della cabina e cosa c’è sotto, con i sensori del telefono e anche senza rete.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pietromezzaroba.github.io/volo-cockpit/">
+<meta property="og:image" content="https://pietromezzaroba.github.io/volo-cockpit/img/copertina.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="preload" href="google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="field" data-gauge="volo" style="--field:color-mix(in oklab, var(--scale-5) 63%, var(--scale-4))">
+<header class="nav"><div class="container"><a class="wordmark" href="#top" aria-label="Volo Cockpit, inizio pagina">Volo Cockpit</a><nav aria-label="Sezioni"><ul>
+<li><a href="#schermate">Schermate</a></li><li><a href="#scheda">Scheda</a></li><li><a href="https://github.com/PietroMezzaroba/volo-cockpit">GitHub</a></li></ul></nav></div></header>
+<main id="top">
+<section class="hero"><div class="container"><div class="hero__text">
+<h1>Il tuo volo, dal finestrino</h1><p class="lead">Quota, velocità, fasi del volo e cosa c’è sotto, con i sensori del telefono.</p>
+<div class="actions"><a class="btn btn--primary" href="https://github.com/PietroMezzaroba/volo-cockpit/releases/latest">Scarica l’APK</a><a class="btn" href="https://github.com/PietroMezzaroba/volo-cockpit">Guarda il codice</a></div></div>
+<p class="datum"><span class="datum__value datum__value--volo" data-value>11.278</span><span class="datum__line"><span data-first>metri, crociera</span><span data-second>minuto 55 di un volo di prova</span></span></p>
+<figure class="instrument"><div class="instrument__panel gauge"><canvas aria-hidden="true"></canvas><label for="track">Trascina lungo il volo</label><input class="track" id="track" type="range" min="0" max="110" step="0.5" value="55"></div><figcaption>Dal rullaggio all’atterraggio, con i colori dell’app.</figcaption></figure>
+</div></section>
+</main>
+</div>
+<section class="section" id="schermate"><div class="container"><div class="head"><h2>Il colore è un dato</h2><p>Arancio vicino a terra, viola in crociera. Le schermate hanno dati di prova.</p></div>
+<ul class="scale" aria-hidden="true">
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:0;--h:12"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:13;--h:14"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:26;--h:17"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:38;--h:19"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:51;--h:21"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:64;--h:23"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:77;--h:26"></li>
+<li style="--a:var(--scale-0);--b:var(--scale-1);--m:90;--h:28"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:3;--h:30"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:15;--h:32"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:28;--h:35"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:41;--h:37"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:54;--h:39"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:67;--h:41"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:79;--h:44"></li>
+<li style="--a:var(--scale-1);--b:var(--scale-2);--m:92;--h:46"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:5;--h:48"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:18;--h:50"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:31;--h:53"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:44;--h:55"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:56;--h:57"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:69;--h:59"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:82;--h:62"></li>
+<li style="--a:var(--scale-2);--b:var(--scale-3);--m:95;--h:64"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:8;--h:66"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:21;--h:68"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:33;--h:71"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:46;--h:73"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:59;--h:75"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:72;--h:77"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:85;--h:80"></li>
+<li style="--a:var(--scale-3);--b:var(--scale-4);--m:97;--h:82"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:10;--h:84"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:23;--h:86"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:36;--h:89"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:49;--h:91"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:62;--h:93"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:74;--h:95"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:87;--h:98"></li>
+<li style="--a:var(--scale-4);--b:var(--scale-5);--m:100;--h:100"></li>
+</ul><div class="scale-ends"><span>a terra</span><span>in crociera, 12.192 m</span></div></div>
+<ul class="rail" tabindex="0" aria-label="Schermate dell’app">
+<li><figure class="shot"><img src="img/volo.webp" width="720" height="1516" alt="Pagina Volo: 11.278 metri in crociera su campo viola, il profilo della quota e la velocità" loading="lazy" decoding="async"><figcaption>Volo, in crociera</figcaption></figure></li>
+<li><figure class="shot"><img src="img/cielo.webp" width="720" height="1516" alt="Pagina Cielo: i satelliti disposti come si vedono dal finestrino, colorati per forza del segnale" loading="lazy" decoding="async"><figcaption>Cielo, i satelliti visti dal finestrino</figcaption></figure></li>
+<li><figure class="shot"><img src="img/traccia.webp" width="720" height="1516" alt="Pagina Traccia: la linea del volo sulla mappa scura e il registro CSV" loading="lazy" decoding="async"><figcaption>Traccia, la linea ha il colore della quota</figcaption></figure></li>
+<li><figure class="shot"><img src="img/fasi.webp" width="720" height="1516" alt="Le fasi del volo dal rullaggio all’atterraggio e la quota della cabina" loading="lazy" decoding="async"><figcaption>Fasi del volo e quota della cabina</figcaption></figure></li>
+<li><figure class="shot"><img src="img/movimento.webp" width="720" height="1516" alt="Pagina Movimento: accelerazione, turbolenza e spettro delle vibrazioni" loading="lazy" decoding="async"><figcaption>Movimento, la turbolenza si misura in g</figcaption></figure></li>
+</ul></section>
+<section class="section" id="scheda"><div class="container"><div class="head"><h2>Cosa c’è dentro</h2><p>Versione 2.0.1, Android 7 o successivo, APK da 17 MB.</p></div><dl class="sheet">
+<div><dt>Fasi del volo</dt><dd>Rullaggio, decollo, salita, crociera, discesa, atterraggio</dd></div>
+<div><dt>Cabina</dt><dd>Quota della cabina, dal barometro</dd></div>
+<div><dt>Sotto di te</dt><dd>Paese, regione, mare e città vicina, senza rete</dd></div>
+<div><dt>Spoofing</dt><dd>Salti di posizione, velocità, quota, orologio, C/N0</dd></div>
+<div><dt>Registro</dt><dd>CSV con una riga al secondo, che può partire da solo al decollo</dd></div>
+<div><dt>Rete</dt><dd>4G e 5G, celle vicine, distanza dall’antenna, controllo delle antenne false</dd></div>
+<div><dt>In background</dt><dd>Quota accanto all’orologio, da Android 16. Si spegne da solo se resti fermo 2 ore</dd></div>
+<div><dt>Licenza</dt><dd>Apache 2.0, <a href="https://github.com/PietroMezzaroba/volo-cockpit">codice su GitHub</a></dd></div>
+</dl></div></section>
+<section aria-labelledby="serie"><h2 class="visually-hidden" id="serie">Le altre due app</h2><ul class="series">
+<li><a class="field" style="--field:color-mix(in oklab, var(--scale-4) 0%, var(--scale-3))" href="https://pietromezzaroba.github.io/aerei-radar/"><span><span class="title">Aerei Radar</span><span class="what">Gli aerei ADS-B con una RTL-SDR</span></span><img src="img/altra-aerei.webp" width="480" height="800" alt="" loading="lazy" decoding="async"></a></li>
+<li><a class="field" style="--field:color-mix(in oklab, var(--scale-2) 0%, var(--scale-1))" href="https://pietromezzaroba.github.io/sintonia-sdr/"><span><span class="title">Sintonia SDR</span><span class="what">Spettro, decoder e scanner radio</span></span><img src="img/altra-sintonia.webp" width="480" height="800" alt="" loading="lazy" decoding="async"></a></li>
+</ul></section>
+<footer class="foot"><div class="container"><p class="wordmark">Volo Cockpit</p><div class="credits">
+<p>Nasce da <a href="https://github.com/PietroMezzaroba/gpstest">GPSTest Volo</a>, con codice e interfaccia nuovi e il motore in Rust. Per curiosità: non usarla per navigare o per la sicurezza del volo.</p>
+<p>Dati geografici offline: Natural Earth (pubblico dominio) e GeoNames (CC BY 4.0). Mappa © OpenStreetMap. Antenne: BeaconDB.</p>
+<p>Fatta da <a href="https://github.com/PietroMezzaroba">Pietro Mezzaroba</a>. L’APK è firmato con una chiave di sviluppo: Android chiederà di permettere l’installazione da questa fonte.</p>
+<p><a href="privacy.html">Informativa sulla privacy</a></p>
+</div></div></footer>
+<script src="strumento.js"></script>
+</body>
+</html>

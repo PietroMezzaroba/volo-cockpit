@@ -1,0 +1,22 @@
+@font-face { font-family: "Google Sans Flex"; src: url("google-sans-flex.woff2") format("woff2"); font-weight: 400 900; font-stretch: 75% 100%; font-display: swap; }
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem;
+  --text-display: clamp(2.5rem, 4.6vw + 0.75rem, 5.25rem); --text-section: clamp(2.125rem, 3.6vw + 0.75rem, 4.25rem); --text-title: clamp(1.25rem, 0.9vw + 0.9rem, 1.75rem); --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-datum: clamp(5rem, 18.6vw, 18rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px;
+  --z-raised: 10;
+  /* The apps' own colours (CockpitTokens.kt, Theme.kt), written in OKLCH */
+  --color-paper: oklch(12% 0.006 285); --color-paper-2: oklch(20.5% 0.008 285); --color-paper-3: oklch(26.5% 0.011 285);
+  --color-ink: oklch(97% 0.004 285); --color-ink-2: oklch(79% 0.012 285); --color-muted: oklch(68% 0.014 285); --color-rule: oklch(32% 0.012 285);
+  --color-night: oklch(14.5% 0.006 285);
+  --scale-0: oklch(71.2% 0.187 40); --scale-1: oklch(85% 0.169 86); --scale-2: oklch(84.3% 0.201 127); --scale-3: oklch(80.5% 0.151 171); --scale-4: oklch(74% 0.143 246); --scale-5: oklch(75.8% 0.145 299);
+  --color-idle: oklch(72% 0.012 285);
+  --color-accent: var(--scale-3); --color-accent-ink: var(--color-night); --color-focus: var(--color-ink);
+  --font-display: "Google Sans Flex", system-ui, sans-serif; --font-body: "Google Sans Flex", system-ui, sans-serif;
+  --radius-sheet: 40px; --radius-shot: 28px; --radius-pill: 999px; --rule-hair: 1px;
+  --tracking-display: -0.02em; --display-weight: 900;
+}
