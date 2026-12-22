@@ -255,7 +255,7 @@ fun SettingsSheet(
             ) { onKeepScreenOn() }
             SwitchRow(
                 "Continua in background",
-                if (background) "GPS, sensori e rete restano attivi a schermo spento" else "Tutto si ferma quando esci dall'app o spegni lo schermo",
+                if (background) "GPS, sensori e rete restano attivi a schermo spento. Si spegne da solo se resti fermo per 2 ore" else "Tutto si ferma quando esci dall'app o spegni lo schermo",
                 background,
             ) { onBackground() }
             SwitchRow("Cabina buia", "Fondo nero anche sulla quota, il colore resta solo nel testo", dark) { onDark() }

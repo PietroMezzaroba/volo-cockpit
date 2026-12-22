@@ -19,8 +19,8 @@ android {
         applicationId = "com.pietro.cockpit.rust"
         minSdk = 24
         targetSdk = 36
-        versionCode = 4
-        versionName = "2.0.0"
+        versionCode = 5
+        versionName = "2.0.1"
 
         ndk {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a")
@@ -75,6 +75,8 @@ dependencies {
     implementation("androidx.graphics:graphics-shapes:1.1.0")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+
+    testImplementation("junit:junit:4.13.2")
 
     // UniFFI Kotlin runtime (JNA 5.17+ AAR with 16 KB page-size alignment for Android 15/16)
     implementation("net.java.dev.jna:jna:5.17.0@aar")

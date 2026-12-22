@@ -22,6 +22,10 @@ class CockpitApplication : Application() {
             imuBridge.setOnScreen(value)
         }
 
+    /** The service turned itself off after staying still (IdleStop): it starts again when the app is opened. */
+    @Volatile
+    var stoppedWhenIdle = false
+
     override fun onCreate() {
         super.onCreate()
         flightBridge = FlightSensorBridge(applicationContext)

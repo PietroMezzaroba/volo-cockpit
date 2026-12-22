@@ -121,6 +121,7 @@ class MainActivity : ComponentActivity() {
         super.onStart()
         app.onScreen = true
         app.startAllSensors()
+        if (app.stoppedWhenIdle && hasLocationPermission()) CockpitForegroundService.start(this)
     }
 
     override fun onStop() {
