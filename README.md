@@ -1,5 +1,7 @@
 # Volo Cockpit
 
+<a href="https://pietromezzaroba.github.io/volo-cockpit/"><img src="https://pietromezzaroba.github.io/volo-cockpit/img/copertina.png" alt="Volo Cockpit: 11.278 metri in crociera, su campo viola" width="100%"></a>
+
 **[Pagina del progetto](https://pietromezzaroba.github.io/volo-cockpit/)** · **[Scarica l'APK](https://github.com/PietroMezzaroba/volo-cockpit/releases/latest)**
 
 App Android per seguire il volo dal finestrino con i sensori del telefono: quota, velocità, fasi del volo, quota della cabina, cosa c'è sotto. Il motore è in Rust, l'interfaccia in Jetpack Compose. Nasce da [GPSTest Volo](https://github.com/PietroMezzaroba/gpstest), con codice e interfaccia nuovi.
