@@ -1,0 +1,19 @@
+.gradle/
+build/
+target/
+local.properties
+.idea/
+.cxx/
+.DS_Store
+# Built by build-all.sh
+android/app/src/main/jniLibs/
+android/app/src/debug/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+firma.properties
+
+# Material for the store, kept on this computer
+play/

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The horizon: ground and sky in the two ends of the altitude scale -->
+    <path android:fillColor="#BE9AFF" android:pathData="M0,0h108v108h-108z" />
+    <group android:rotation="-18" android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#FF703A" android:pathData="M-40,56h190v120h-190z" />
+    </group>
+</vector>

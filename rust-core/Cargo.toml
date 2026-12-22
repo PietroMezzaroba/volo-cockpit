@@ -1,0 +1,22 @@
+[package]
+name = "cockpit-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "cockpit_core"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+
+[dependencies]
+uniffi = { version = "0.28.3", features = ["cli"] }
+rustfft = "6.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

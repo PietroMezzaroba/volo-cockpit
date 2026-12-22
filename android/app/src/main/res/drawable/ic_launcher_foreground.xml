@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The aircraft symbol of the attitude indicator -->
+    <group>
+        <path android:strokeColor="#0B0B0E" android:strokeWidth="7.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M28,53H42C42,60 47,65 54,65C61,65 66,60 66,53H80" />
+        <path android:fillColor="#0B0B0E" android:pathData="M54,45a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    </group>
+</vector>
